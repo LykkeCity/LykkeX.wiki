@@ -1,1 +1,1 @@
-Welcome to the LykkeX wiki!
+Welcome to the new global marketplace based on the technology of Bitcoin!
